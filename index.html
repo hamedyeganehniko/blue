@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Blue, With Sincerity — a little apology, wrapped in a world of blue flowers.">
+  <title>BLUE, WITH SINCERITY.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://unpkg.com/lucide@latest"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <main>
+    <section class="intro" id="top" aria-label="Introduction">
+      <div class="intro-photo" role="img" aria-label="Blue hydrangeas in soft morning light"></div>
+      <div class="intro-shade"></div>
+      <div class="intro-content">
+        <p class="eyebrow intro-eyebrow">A NOTE IN BLUE <span>—</span> 001</p>
+        <h1 class="hero-title" dir="ltr">BLUE, WITH<br><em>SINCERITY.</em></h1>
+        <p class="hero-subtitle" dir="ltr">A little apology, wrapped in a world of blue flowers.</p>
+        <p class="hero-persian">بعضی حرف‌ها رو می‌شه قشنگ‌تر و درست‌تر گفت...</p>
+        <a class="enter-link" href="#gallery"><span>Enter the garden</span><i data-lucide="arrow-down-left"></i></a>
+      </div>
+      <div class="intro-index" dir="ltr">BOTANICAL STUDY <span>01 / 06</span></div>
+      <div class="scroll-note" dir="ltr">SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="manifesto section-pad">
+      <div class="section-kicker"><span>01</span><span class="kicker-line"></span><span>THE THOUGHT</span></div>
+      <div class="manifesto-grid">
+        <p class="manifesto-side" dir="ltr">A MOMENT<br>OF SINCERITY</p>
+        <div class="manifesto-copy">
+          <h2 class="display-heading">Some things deserve<br><em>a softer ending.</em></h2>
+          <p>گاهی مهم نیست یک حرف با چه نیتی گفته شده؛ مهم اینه که وقتی می‌فهمیم ممکنه باعث ناراحتی کسی شده باشه، چطور باهاش روبه‌رو می‌شیم.</p>
+          <p class="muted-line">An apology doesn't need an audience. It needs honesty.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker"><span>02</span><span class="kicker-line"></span><span>THE BLUE COLLECTION</span></div>
+          <h2 class="display-heading">A garden of<br><em>small reminders.</em></h2>
+        </div>
+        <p class="heading-note">Five quiet studies in blue.<br>Take a moment with each one.</p>
+      </div>
+
+      <div class="slider-shell">
+        <button class="slider-arrow prev" type="button" aria-label="Previous flower"><i data-lucide="arrow-right"></i></button>
+        <div class="flower-slider" id="flowerSlider" tabindex="0" aria-label="Blue flower gallery">
+          <article class="flower-card">
+            <div class="card-image image-hydrangea"></div>
+            <div class="card-meta"><span>PLATE 01 / HYDRANGEA</span><span>01—05</span></div>
+            <div class="card-copy"><h3>A Gentle Reminder</h3><p>Even the smallest things deserve kindness.</p></div>
+          </article>
+          <article class="flower-card">
+            <div class="card-image image-delphinium"></div>
+            <div class="card-meta"><span>PLATE 02 / DELPHINIUM</span><span>02—05</span></div>
+            <div class="card-copy"><h3>Words Matter</h3><p>A good intention does not erase an unexpected hurt.</p></div>
+          </article>
+          <article class="flower-card">
+            <div class="card-image image-forget"></div>
+            <div class="card-meta"><span>PLATE 03 / MYOSOTIS</span><span>03—05</span></div>
+            <div class="card-copy"><h3>A Quiet Thought</h3><p>Some friendships are worth treating with care.</p></div>
+          </article>
+          <article class="flower-card">
+            <div class="card-image image-iris"></div>
+            <div class="card-meta"><span>PLATE 04 / IRIS</span><span>04—05</span></div>
+            <div class="card-copy"><h3>Room to Breathe</h3><p>There is beauty in giving someone space.</p></div>
+          </article>
+          <article class="flower-card">
+            <div class="card-image image-cornflower"></div>
+            <div class="card-meta"><span>PLATE 05 / CORNFLOWER</span><span>05—05</span></div>
+            <div class="card-copy"><h3>With Sincerity</h3><p>No expectations. Just an honest apology.</p></div>
+          </article>
+        </div>
+        <button class="slider-arrow next" type="button" aria-label="Next flower"><i data-lucide="arrow-left"></i></button>
+      </div>
+      <div class="slider-bottom">
+        <div class="slider-dots" id="sliderDots" aria-label="Choose a flower"></div>
+        <span class="drag-hint" dir="ltr">DRAG / SWIPE TO DISCOVER</span>
+      </div>
+    </section>
+
+    <section class="glass-section section-pad">
+      <div class="section-kicker"><span>03</span><span class="kicker-line"></span><span>A SMALL SYMBOL</span></div>
+      <div class="glass-layout">
+        <div class="glass-copy">
+          <p class="eyebrow">A LITTLE LIGHT, HELD GENTLY</p>
+          <h2 class="display-heading">Not perfect.<br><em>Just sincere.</em></h2>
+          <p>برای من مهمه که وقتی متوجه می‌شم حرفم باعث ناراحتیت شده، مسئولیتش رو بپذیرم. نه برای اینکه همه‌چیز رو فوری درست کنم؛ فقط چون احترام و احساس تو مهمه.</p>
+          <span class="tap-hint"><i data-lucide="mouse-pointer-2"></i> لمسش کن؛ فقط یک لحظه‌ی کوچک از نور</span>
+        </div>
+        <button class="glass-heart" id="glassHeart" type="button" aria-label="Illuminate the glass sculpture">
+          <span class="heart-halo"></span><span class="heart-shape">♥</span><span class="heart-glint"></span>
+          <span class="heart-caption">A QUIET GESTURE</span>
+        </button>
+      </div>
+      <p class="heart-reveal" id="heartReveal" aria-live="polite">Not perfect. Just sincere.</p>
+    </section>
+
+    <section class="apology-section section-pad" id="apology">
+      <div class="apology-image" role="img" aria-label="Blue flowers in a quiet garden"></div>
+      <div class="apology-panel">
+        <div class="section-kicker"><span>04</span><span class="kicker-line"></span><span>THE APOLOGY</span></div>
+        <p class="eyebrow">A NOTE, WRITTEN WITH CARE</p>
+        <h2 class="display-heading">A few words,<br><em>sincerely.</em></h2>
+        <div class="apology-text">
+          <p class="salutation">فاطیما...</p>
+          <p>اون حرف از نظر من یه شوخی بود، اما الان می‌فهمم که برای تو خوشایند نبود.</p>
+          <p>قصد نداشتم ناراحتت کنم یا باعث بشم احساس بدی داشته باشی.</p>
+          <p>ولی می‌دونم نیت خوب، ناراحتی‌ای رو که ایجاد شده از بین نمی‌بره.</p>
+          <p>برای همین، بدون هیچ توجیهی، بابتش متأسفم.</p>
+          <p>برای دوستی‌مون ارزش قائلم و دلم می‌خواد همیشه بینمون احترام و آرامش وجود داشته باشه.</p>
+        </div>
+        <div class="signature-rule"></div>
+        <p class="apology-foot" dir="ltr">A SIMPLE, HONEST ACKNOWLEDGEMENT.</p>
+      </div>
+    </section>
+
+    <section class="garden-section section-pad">
+      <div class="section-kicker"><span>05</span><span class="kicker-line"></span><span>THE LITTLE GARDEN</span></div>
+      <div class="garden-heading">
+        <h2 class="display-heading">Let quiet things<br><em>come into bloom.</em></h2>
+        <p>هیچ عجله‌ای نیست. بعضی چیزها فقط به کمی فضا و آرامش احتیاج دارن.</p>
+      </div>
+      <div class="garden-art" id="gardenArt" aria-label="An animated garden of blue flowers">
+        <span class="garden-label left-label" dir="ltr">GROW AT YOUR OWN PACE</span>
+        <div class="stem stem-one"><span class="bloom bloom-one"><i></i><i></i><i></i><i></i><i></i><b></b></span></div>
+        <div class="stem stem-two"><span class="bloom bloom-two"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span></div>
+        <div class="stem stem-three"><span class="bloom bloom-three"><i></i><i></i><i></i><i></i><i></i><b></b></span></div>
+        <div class="stem stem-four"><span class="bloom bloom-four"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span></div>
+        <span class="garden-label right-label" dir="ltr">A MOMENT OF STILLNESS</span>
+      </div>
+    </section>
+
+    <section class="final-scene">
+      <div class="final-photo"></div><div class="final-overlay"></div>
+      <div class="final-content">
+        <p class="eyebrow">06 — WITH RESPECT</p>
+        <h2 dir="ltr">Take your <em>time.</em></h2>
+        <p class="final-sub" dir="ltr">No expectations. No pressure. Just sincerity.</p>
+        <div class="final-persian">
+          <p>نمی‌خوام برای جواب دادن عجله‌ای داشته باشی.</p>
+          <p>فقط خواستم بدونی ناراحتیت برام مهمه و بابت حرفی که زدم واقعاً متأسفم.</p>
+          <p>هر وقت خودت خواستی، فرصت یه گفت‌وگوی آروم پیش بیاد.</p>
+        </div>
+        <div class="final-signature" dir="ltr"><span>With respect,</span><strong>Hamed</strong></div>
+      </div>
+      <footer dir="ltr"><span>MADE WITH CARE. IN SHADES OF BLUE.</span><a href="#top" aria-label="Back to top"><i data-lucide="arrow-up"></i></a><span>© 2026 — A QUIET GESTURE</span></footer>
+    </section>
+  </main>
+</body>
+</html>
